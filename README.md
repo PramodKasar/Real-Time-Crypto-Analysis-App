@@ -13,6 +13,20 @@ Exploratory analysis of cryptocurrency market data and a Streamlit app that esti
 
 The app takes values typed in by hand. It does not fetch live market data.
 
+## Tech stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+| Layer | Technology | Used for |
+|---|---|---|
+| Language | Python | App and notebook |
+| Interface | Streamlit | Web app |
+| Machine learning | scikit-learn 1.5.1 | Feature selection, scaling and regression |
+| Data | yfinance, pandas, NumPy | Downloading and preparing market data |
+| Visualization | Matplotlib, Seaborn | Exploratory analysis |
+| Development | Jupyter Notebook | Analysis and training |
+| Model storage | pickle | Saving the model and scaler |
+
 ## How it works
 
 1. **Data:** daily closing price and volume for the four coins (1,826 rows, 9 October 2021 to 9 October 2026 in the saved notebook run).
